@@ -1,0 +1,208 @@
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+PrismaClientConstructorValidationError: Invalid value undefined for datasource "db" provided to PrismaClient constructor.
+It should have this form: { url: "CONNECTION_STRING" }
+Read more at https://pris.ly/d/client-constructor
+    at Object.datasources (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:124:86)
+    at Gl (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:126:2527)
+    at new t (/Users/gauravbajaj/Downloads/whatsapp-scaled/node_modules/@prisma/client/runtime/library.js:130:748)
+    at Object.<anonymous> (/Users/gauravbajaj/Downloads/whatsapp-scaled/src/lib/prisma.js:14:16)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)

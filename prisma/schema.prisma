@@ -1,0 +1,183 @@
+// prisma/schema.prisma
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(uuid()) @db.Uuid
+  username     String   @unique @db.VarChar(30)
+  email        String   @unique @db.VarChar(255)
+  passwordHash String   @db.VarChar(255)
+  avatarUrl    String?  @db.VarChar(500)
+  about        String?  @default("Hey there!") @db.VarChar(200)
+  isOnline     Boolean  @default(false)
+  isBanned     Boolean  @default(false)
+  lastSeen     DateTime @default(now())
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  sentMessages     Message[]     @relation("SentMessages")
+  groupMemberships GroupMember[]
+  createdGroups    Group[]       @relation("GroupCreator")
+  initiatedCalls   Call[]        @relation("CallInitiator")
+  receivedCalls    Call[]        @relation("CallReceiver")
+  contacts         Contact[]     @relation("UserContacts")
+  contactOf        Contact[]     @relation("ContactOf")
+
+  @@index([email])
+  @@index([username])
+  @@index([isOnline])
+  @@index([createdAt])
+}
+
+model Contact {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  contactId String   @db.Uuid
+  createdAt DateTime @default(now())
+
+  user    User @relation("UserContacts", fields: [userId], references: [id], onDelete: Cascade)
+  contact User @relation("ContactOf", fields: [contactId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, contactId])
+  @@index([userId])
+}
+
+model Chat {
+  id        String   @id @default(uuid()) @db.Uuid
+  isGroup   Boolean  @default(false)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  messages     Message[]
+  group        Group?
+  participants ChatParticipant[]
+
+  @@index([updatedAt(sort: Desc)])
+  @@index([isGroup])
+}
+
+model ChatParticipant {
+  id       String   @id @default(uuid()) @db.Uuid
+  chatId   String   @db.Uuid
+  userId   String   @db.Uuid
+  joinedAt DateTime @default(now())
+
+  chat Chat @relation(fields: [chatId], references: [id], onDelete: Cascade)
+
+  @@unique([chatId, userId])
+  @@index([chatId])
+  @@index([userId])
+}
+
+model Group {
+  id          String   @id @default(uuid()) @db.Uuid
+  name        String   @db.VarChar(100)
+  description String?  @db.VarChar(500)
+  avatarUrl   String?  @db.VarChar(500)
+  chatId      String   @unique @db.Uuid
+  createdById String   @db.Uuid
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  chat      Chat          @relation(fields: [chatId], references: [id], onDelete: Cascade)
+  createdBy User          @relation("GroupCreator", fields: [createdById], references: [id])
+  members   GroupMember[]
+
+  @@index([createdById])
+}
+
+model GroupMember {
+  id       String          @id @default(uuid()) @db.Uuid
+  groupId  String          @db.Uuid
+  userId   String          @db.Uuid
+  role     GroupMemberRole @default(MEMBER)
+  joinedAt DateTime        @default(now())
+
+  group Group @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([groupId, userId])
+  @@index([groupId])
+  @@index([userId])
+  @@index([groupId, role])
+}
+
+enum GroupMemberRole {
+  ADMIN
+  MEMBER
+}
+
+// Messages table — the highest-traffic table in the system
+// Partitioned by createdAt in production (not supported by Prisma natively,
+// create partitions via raw SQL migration)
+model Message {
+  id          String      @id @default(uuid()) @db.Uuid
+  chatId      String      @db.Uuid
+  senderId    String      @db.Uuid
+  content     String?     @db.VarChar(65535)
+  type        MessageType @default(TEXT)
+  mediaUrl    String?     @db.VarChar(500)
+  mediaMime   String?     @db.VarChar(100)
+  duration    Int?
+  isRead      Boolean     @default(false)
+  isDelivered Boolean     @default(false)
+  deletedAt   DateTime?
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+
+  chat   Chat @relation(fields: [chatId], references: [id], onDelete: Cascade)
+  sender User @relation("SentMessages", fields: [senderId], references: [id], onDelete: Cascade)
+
+  // Critical indexes for message queries
+  @@index([chatId, createdAt(sort: Desc)])   // Primary query: messages in a chat, newest first
+  @@index([senderId, createdAt(sort: Desc)]) // User's sent messages
+  @@index([chatId, isRead])                  // Unread count queries
+  @@index([deletedAt])                       // Filter deleted messages
+  @@index([createdAt(sort: Desc)])           // Global message timeline
+}
+
+enum MessageType {
+  TEXT
+  IMAGE
+  AUDIO
+  VIDEO
+  FILE
+  SYSTEM
+}
+
+model Call {
+  id          String     @id @default(uuid()) @db.Uuid
+  initiatorId String     @db.Uuid
+  receiverId  String     @db.Uuid
+  type        CallType
+  status      CallStatus @default(RINGING)
+  startedAt   DateTime?
+  endedAt     DateTime?
+  createdAt   DateTime   @default(now())
+
+  initiator User @relation("CallInitiator", fields: [initiatorId], references: [id])
+  receiver  User @relation("CallReceiver", fields: [receiverId], references: [id])
+
+  @@index([initiatorId, createdAt(sort: Desc)])
+  @@index([receiverId, createdAt(sort: Desc)])
+  @@index([status])
+}
+
+enum CallType {
+  AUDIO
+  VIDEO
+}
+
+enum CallStatus {
+  RINGING
+  ACCEPTED
+  REJECTED
+  MISSED
+  ENDED
+}

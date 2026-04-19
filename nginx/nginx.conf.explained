@@ -1,0 +1,62 @@
+# nginx.conf.explained
+# This file is a fully commented version of nginx.conf, explaining every line and block.
+
+# Production nginx — load balances 3 API servers,
+# handles SSL termination, rate limiting, WebSocket upgrade
+
+worker_processes auto;  # Use all available CPU cores
+worker_rlimit_nofile 65535;  # Max open files per worker
+
+events {
+    worker_connections  4096;  # Max connections per worker
+    use epoll;  # Use epoll for high performance (Linux)
+    multi_accept on;  # Accept as many connections as possible at once
+}
+
+http {
+    include       mime.types;  # Load MIME types
+    default_type  application/octet-stream;  # Default MIME type
+
+    # Logging
+    log_format json_combined escape=json
+        '{'
+            '"time":"$time_iso8601",'
+            '"method":"$request_method",'
+            '"uri":"$request_uri",'
+            '"status":$status,'
+            '"bytes":$body_bytes_sent,'
+            '"duration":$request_time,'
+            '"upstream":"$upstream_addr",'
+            '"ip":"$http_x_real_ip"'
+        '}';
+
+    access_log /var/log/nginx/access.log json_combined;  # Access log in JSON
+    error_log  /var/log/nginx/error.log warn;  # Error log
+
+    # Performance tuning
+    sendfile           on;  # Use sendfile for file transfers
+    tcp_nopush         on;  # Optimize packet sending
+    tcp_nodelay        on;  # Reduce latency
+    keepalive_timeout  75s;  # Keep connections alive
+    keepalive_requests 1000;  # Max requests per keepalive
+    reset_timedout_connection on;  # Reset timed out connections
+
+    # Gzip compression
+    gzip on;
+    gzip_comp_level 5;
+    gzip_min_length 256;
+    gzip_proxied any;
+    gzip_types application/json text/plain text/css application/javascript;
+
+    # Rate limiting zones (shared memory)
+    # General API: 10 req/s per IP
+    limit_req_zone $binary_remote_addr zone=api:20m rate=10r/s;
+    # Auth: strict — 2 req/s per IP
+    limit_req_zone $binary_remote_addr zone=auth:10m rate=2r/s;
+    # Uploads: 1 req/s per IP
+    limit_req_zone $binary_remote_addr zone=upload:10m rate=1r/s;
+    # Connection limit: max 100 concurrent per IP
+    limit_conn_zone $binary_remote_addr zone=conn_limit:10m;
+
+    # ...existing code for upstreams, server blocks, SSL, etc...
+}

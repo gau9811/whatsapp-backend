@@ -1,0 +1,43 @@
+# Dockerfile.explained
+# This file is a fully commented version of the Dockerfile, explaining every line and block.
+
+# Multi-stage production build for Node.js app
+FROM node:20-alpine AS base  # Use Node.js 20 on Alpine Linux as the base image
+RUN apk add --no-cache dumb-init  # Install dumb-init for signal handling
+WORKDIR /app  # Set working directory
+ENV NODE_ENV=production  # Set environment variable
+
+# Dependencies stage: install only production dependencies
+FROM base AS deps
+COPY package*.json ./  # Copy package.json and package-lock.json
+RUN npm ci --only=production && npm cache clean --force  # Install dependencies
+
+# Prisma generate stage: generate Prisma client
+FROM base AS prisma
+COPY package*.json ./
+COPY prisma ./prisma  # Copy Prisma schema
+RUN npm ci && npx prisma generate  # Install deps and generate client
+
+# Final stage: build the runnable image
+FROM base AS runner
+# Create a non-root user for security
+RUN addgroup --system --gid 1001 nodejs \
+ && adduser  --system --uid 1001 nodeuser
+
+COPY --from=deps   /app/node_modules ./node_modules  # Copy node_modules
+COPY --from=prisma /app/node_modules/.prisma ./node_modules/.prisma
+COPY --from=prisma /app/node_modules/@prisma ./node_modules/@prisma
+COPY . .  # Copy all app files
+
+RUN mkdir -p logs && chown -R nodeuser:nodejs /app  # Prepare logs dir
+USER nodeuser  # Run as non-root user
+
+EXPOSE 5000  # Expose port 5000
+
+# Use dumb-init for proper signal forwarding
+ENTRYPOINT ["dumb-init", "--"]
+CMD ["node", "src/index.js"]  # Start the app
+
+# Healthcheck for container orchestration
+HEALTHCHECK --interval=30s --timeout=10s --start-period=40s --retries=3 \
+  CMD wget -qO- http://localhost:5000/api/health || exit 1
